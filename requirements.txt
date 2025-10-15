@@ -1,0 +1,5 @@
+# PDF Processing
+PyMuPDF==1.23.8
+
+# CLI
+argparse==1.4.0
